@@ -1,0 +1,13 @@
+data/raw/*
+data/processed/*
+results/figures/*
+results/tables/*
+*.Rhistory
+.Rproj.user/
+
+# GDC legacy download artifacts (UUID dirs, MANIFEST, tar chunks)
+GDCdata/
+MANIFEST.txt
+[0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f]-*/
+*.tar.gz
+*.rds
