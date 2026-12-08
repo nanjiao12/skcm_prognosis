@@ -91,7 +91,7 @@
 - docs/ 投稿相关材料（含 article_outline.md、manuscript_draft.md、manuscript_results.md）
 
 ## 5. 环境状态
-- Git：本地仓库分支 main，身份已配置；远程 GitHub 待有效 PAT（提供的 token 仅能访问 nanjiao12/astrology-query，无法创建仓库）
+- Git：本地仓库分支 main，身份已配置；**远程 GitHub 已推送成功（2026-12-08）**：`https://github.com/nanjiao12/skcm_prognosis`，20 个 git 跟踪文件全部上线。本地 4 个提交（e380c3d、138c1c8、5fb4076、849f1a5）；远程为 Contents API 生成的等价文件快照（本地 git 网络栈无法直连 github.com，故未逐条复现提交历史）。
 - R：R 4.6.2 已安装（`C:\Program Files\R\R-4.6.2\bin\Rscript.exe`）
 - 已装包：BiocManager 1.30.27、GEOquery 2.82.0、Biobase 2.74.0、TCGAbiolinks、org.Hs.eg.db 3.24.6（源码安装）、R.utils
 - 已装建模包：msigdbr、glmnet、survival、survminer、timeROC、rms（limma / clusterProfiler 因缺编译工具未装，可用在线 Metascape 替代）
@@ -142,12 +142,14 @@
 
 ## 9. 投稿策略（关键）
 
-现有**终点一致的 OS 外部验证阳性**（GSE19234），可考虑 IJMS / Frontiers in Immunology / BMC Genomics。必须如实写明：GSE19234 仅 44 例、中位随访 631 天、仅 1 年 AUC 可靠；GSE65904 跨平台验证失败。不要隐瞒后者——用"平台 + 终点双差异"解释。投稿前补齐作者信息与参考文献 5、6，并决定探索性分析是否完成。
+现有**终点一致的 OS 外部验证阳性**（GSE19234），可考虑 IJMS / Frontiers in Immunology / BMC Genomics。必须如实写明：GSE19234 仅 44 例、中位随访 631 天、仅 1 年 AUC 可靠；GSE65904 跨平台验证失败。不要隐瞒后者——用"平台 + 终点双差异"解释。参考文献 5、6 已核实写入；探索性分析（TIMER2.0/TIDE）已删除，不留空占位；仅作者姓名/单位/通讯邮箱待本人回填（稿件顶部为规范模板）。
 
-远程 GitHub：token 权限不足（仅 nanjiao12/astrology-query），需有效 PAT 才能推送；本地提交已完成。
+远程 GitHub：已推送至 `https://github.com/nanjiao12/skcm_prognosis`（2026-12-08）。token 为 fine-grained PAT，需 Administration（建仓）+ Contents/code（写文件）两项权限；本机 git 网络栈无法直连 github.com，改用 GitHub Contents API 逐文件推送，效果等同文件快照。
 
 ## 10. 待办
-- [ ] 探索性分析 TIMER2.0 / TIDE 尚未运行（论文中如实标注未完成）
-- [ ] 补参考文献 5、6（11 已从阴性版移除）
-- [ ] 投稿前核实 GSE19234 是否适合作为主验证队列（样本量小的审稿风险）
-- [ ] 有效 PAT 到位后推送远程
+- [x] 参考文献 5、6 已核实写入（Guo W 2023 Heliyon；Shen X 2022 Front Genet，均真实未撤稿）
+- [x] 探索性分析 TIMER2.0 / TIDE 已删除（在线工具无法纯本地运行，不编造结果）
+- [x] 远程 GitHub 推送完成（https://github.com/nanjiao12/skcm_prognosis）
+- [ ] **待作者本人提供**：作者姓名、单位、通讯作者及邮箱（稿件顶部规范模板，回填后删除说明行）
+- [ ] 投稿前核实 GSE19234 是否适合作为主验证队列（样本量小的审稿风险，Methods 3.5 已写明）
+- [ ] 如需把本地 4 个提交历史也同步到远程，需解决本机 git → github.com 的网络栈问题（当前用 API 推送文件快照）
